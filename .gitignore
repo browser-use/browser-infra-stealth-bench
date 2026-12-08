@@ -1,0 +1,4 @@
+.env
+run_data/
+__pycache__/
+.venv/
