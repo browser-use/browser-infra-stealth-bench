@@ -1,0 +1,237 @@
+{
+ "schema": "bu-stealth-status/v1",
+ "generated_at": "2026-12-09T11:07:42+00:00",
+ "method": {
+  "provider": "browser-use",
+  "proxy": "us",
+  "fingerprint": "random",
+  "timeout_s": 180,
+  "pulse_targets": 45,
+  "full_targets": 321,
+  "scorer": "page served, no block page, status ok; infra errors excluded",
+  "repo_url": "https://github.com/browser-use/browser-infra-stealth-bench"
+ },
+ "latest_pulse": {
+  "attempts": 45,
+  "passed": 45,
+  "pass_rate": 100.0,
+  "latency_ms": {
+   "p50": 22352,
+   "p90": 44578
+  },
+  "by_vendor": {
+   "akamai": {
+    "attempts": 7,
+    "passed": 7,
+    "pass_rate": 100.0
+   },
+   "aws-waf": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   },
+   "cloudflare": {
+    "attempts": 16,
+    "passed": 16,
+    "pass_rate": 100.0
+   },
+   "cloudfront": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   },
+   "custom": {
+    "attempts": 4,
+    "passed": 4,
+    "pass_rate": 100.0
+   },
+   "datadome": {
+    "attempts": 4,
+    "passed": 4,
+    "pass_rate": 100.0
+   },
+   "fastly": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   },
+   "geetest": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   },
+   "hcaptcha": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   },
+   "imperva": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   },
+   "kasada": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   },
+   "none detected": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   },
+   "perimeterx": {
+    "attempts": 4,
+    "passed": 4,
+    "pass_rate": 100.0
+   },
+   "recaptcha": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   },
+   "shape": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   }
+  },
+  "run_id": "pulse-20261209T1101Z",
+  "started_at": "2026-12-09T11:01:45.250Z",
+  "finished_at": "2026-12-09T11:07:42.024Z"
+ },
+ "latest_full": {
+  "attempts": 321,
+  "passed": 309,
+  "pass_rate": 96.3,
+  "latency_ms": {
+   "p50": 22176,
+   "p90": 45090
+  },
+  "by_vendor": {
+   "akamai": {
+    "attempts": 69,
+    "passed": 69,
+    "pass_rate": 100.0
+   },
+   "amazon": {
+    "attempts": 3,
+    "passed": 1,
+    "pass_rate": 33.3
+   },
+   "aws-waf": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   },
+   "cloudflare": {
+    "attempts": 109,
+    "passed": 107,
+    "pass_rate": 98.2
+   },
+   "cloudfront": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   },
+   "custom": {
+    "attempts": 48,
+    "passed": 46,
+    "pass_rate": 95.8
+   },
+   "datadome": {
+    "attempts": 27,
+    "passed": 25,
+    "pass_rate": 92.6
+   },
+   "fastly": {
+    "attempts": 3,
+    "passed": 3,
+    "pass_rate": 100.0
+   },
+   "geetest": {
+    "attempts": 4,
+    "passed": 2,
+    "pass_rate": 50.0
+   },
+   "hcaptcha": {
+    "attempts": 3,
+    "passed": 3,
+    "pass_rate": 100.0
+   },
+   "imperva": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   },
+   "kasada": {
+    "attempts": 4,
+    "passed": 4,
+    "pass_rate": 100.0
+   },
+   "none detected": {
+    "attempts": 8,
+    "passed": 8,
+    "pass_rate": 100.0
+   },
+   "perimeterx": {
+    "attempts": 31,
+    "passed": 29,
+    "pass_rate": 93.5
+   },
+   "recaptcha": {
+    "attempts": 8,
+    "passed": 8,
+    "pass_rate": 100.0
+   },
+   "shape": {
+    "attempts": 1,
+    "passed": 1,
+    "pass_rate": 100.0
+   }
+  },
+  "run_id": "full-20261209T0128Z",
+  "started_at": "2026-12-09T01:28:54.889Z",
+  "finished_at": "2026-12-09T02:15:49.338Z",
+  "protected": {
+   "attempts": 201,
+   "passed": 195,
+   "pass_rate": 97.0
+  },
+  "deep": {
+   "attempts": 120,
+   "passed": 114,
+   "pass_rate": 95.0
+  }
+ },
+ "series_7d": [
+  {
+   "at": "2026-12-09T00:41:25.757Z",
+   "kind": "full",
+   "pass_rate": 96.3,
+   "attempts": 321,
+   "p50_ms": 22252
+  },
+  {
+   "at": "2026-12-09T01:28:43.792Z",
+   "kind": "full",
+   "pass_rate": 96.9,
+   "attempts": 321,
+   "p50_ms": 22283
+  },
+  {
+   "at": "2026-12-09T02:15:49.338Z",
+   "kind": "full",
+   "pass_rate": 96.3,
+   "attempts": 321,
+   "p50_ms": 22176
+  },
+  {
+   "at": "2026-12-09T11:07:42.024Z",
+   "kind": "pulse",
+   "pass_rate": 100.0,
+   "attempts": 45,
+   "p50_ms": 22352
+  }
+ ]
+}
