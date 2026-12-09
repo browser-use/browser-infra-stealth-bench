@@ -1,6 +1,6 @@
 {
  "schema": "bu-stealth-status/v1",
- "generated_at": "2026-12-09T11:07:42+00:00",
+ "generated_at": "2026-12-09T12:11:51+00:00",
  "method": {
   "provider": "browser-use",
   "proxy": "us",
@@ -9,15 +9,23 @@
   "pulse_targets": 45,
   "full_targets": 321,
   "scorer": "page served, no block page, status ok; infra errors excluded",
-  "repo_url": "https://github.com/browser-use/browser-infra-stealth-bench"
+  "repo_url": "https://github.com/browser-use/browser-infra-stealth-bench",
+  "sets": {
+   "protected": "201 landing pages behind bot protection (Cloudflare, DataDome, PerimeterX, Akamai, Kasada and others), one fresh session per attempt",
+   "deep": "120 deeper pages (search, product, cart, login) on 50 heavily protected sites, where agents actually get blocked"
+  },
+  "cadence": {
+   "pulse": "hourly at :05 UTC",
+   "full": "daily at 04:10 UTC"
+  }
  },
  "latest_pulse": {
   "attempts": 45,
   "passed": 45,
   "pass_rate": 100.0,
   "latency_ms": {
-   "p50": 22352,
-   "p90": 44578
+   "p50": 22747,
+   "p90": 44879
   },
   "by_vendor": {
    "akamai": {
@@ -96,9 +104,9 @@
     "pass_rate": 100.0
    }
   },
-  "run_id": "pulse-20261209T1101Z",
-  "started_at": "2026-12-09T11:01:45.250Z",
-  "finished_at": "2026-12-09T11:07:42.024Z"
+  "run_id": "pulse-20261209T1205Z",
+  "started_at": "2026-12-09T12:05:23.927Z",
+  "finished_at": "2026-12-09T12:11:51.276Z"
  },
  "latest_full": {
   "attempts": 321,
@@ -232,6 +240,13 @@
    "pass_rate": 100.0,
    "attempts": 45,
    "p50_ms": 22352
+  },
+  {
+   "at": "2026-12-09T12:11:51.276Z",
+   "kind": "pulse",
+   "pass_rate": 100.0,
+   "attempts": 45,
+   "p50_ms": 22747
   }
  ]
 }
