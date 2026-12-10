@@ -1,6 +1,6 @@
 {
  "schema": "bu-stealth-status/v1",
- "generated_at": "2026-12-10T11:11:47+00:00",
+ "generated_at": "2026-12-10T12:11:40+00:00",
  "method": {
   "provider": "browser-use",
   "proxy": "us",
@@ -21,11 +21,11 @@
  },
  "latest_pulse": {
   "attempts": 45,
-  "passed": 45,
-  "pass_rate": 100.0,
+  "passed": 44,
+  "pass_rate": 97.8,
   "latency_ms": {
-   "p50": 22578,
-   "p90": 45305
+   "p50": 22087,
+   "p90": 44734
   },
   "by_vendor": {
    "akamai": {
@@ -65,8 +65,8 @@
    },
    "geetest": {
     "attempts": 1,
-    "passed": 1,
-    "pass_rate": 100.0
+    "passed": 0,
+    "pass_rate": 0.0
    },
    "hcaptcha": {
     "attempts": 1,
@@ -104,9 +104,9 @@
     "pass_rate": 100.0
    }
   },
-  "run_id": "pulse-20261210T1105Z",
-  "started_at": "2026-12-10T11:05:25.099Z",
-  "finished_at": "2026-12-10T11:11:46.893Z"
+  "run_id": "pulse-20261210T1205Z",
+  "started_at": "2026-12-10T12:05:24.196Z",
+  "finished_at": "2026-12-10T12:11:40.285Z"
  },
  "latest_full": {
   "attempts": 321,
@@ -408,6 +408,13 @@
    "pass_rate": 100.0,
    "attempts": 45,
    "p50_ms": 22578
+  },
+  {
+   "at": "2026-12-10T12:11:40.285Z",
+   "kind": "pulse",
+   "pass_rate": 97.8,
+   "attempts": 45,
+   "p50_ms": 22087
   }
  ]
 }
