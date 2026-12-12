@@ -1,6 +1,6 @@
 {
  "schema": "bu-stealth-status/v1",
- "generated_at": "2026-12-12T04:11:21+00:00",
+ "generated_at": "2026-12-12T04:59:38+00:00",
  "method": {
   "provider": "browser-use",
   "proxy": "us",
@@ -110,22 +110,22 @@
  },
  "latest_full": {
   "attempts": 321,
-  "passed": 305,
-  "pass_rate": 95.0,
+  "passed": 309,
+  "pass_rate": 96.3,
   "latency_ms": {
-   "p50": 22368,
-   "p90": 44985
+   "p50": 22370,
+   "p90": 45281
   },
   "by_vendor": {
    "akamai": {
     "attempts": 69,
-    "passed": 68,
-    "pass_rate": 98.6
+    "passed": 69,
+    "pass_rate": 100.0
    },
    "amazon": {
     "attempts": 3,
-    "passed": 1,
-    "pass_rate": 33.3
+    "passed": 2,
+    "pass_rate": 66.7
    },
    "aws-waf": {
     "attempts": 1,
@@ -134,8 +134,8 @@
    },
    "cloudflare": {
     "attempts": 109,
-    "passed": 107,
-    "pass_rate": 98.2
+    "passed": 108,
+    "pass_rate": 99.1
    },
    "cloudfront": {
     "attempts": 1,
@@ -149,8 +149,8 @@
    },
    "datadome": {
     "attempts": 27,
-    "passed": 23,
-    "pass_rate": 85.2
+    "passed": 24,
+    "pass_rate": 88.9
    },
    "fastly": {
     "attempts": 3,
@@ -164,8 +164,8 @@
    },
    "hcaptcha": {
     "attempts": 3,
-    "passed": 3,
-    "pass_rate": 100.0
+    "passed": 2,
+    "pass_rate": 66.7
    },
    "imperva": {
     "attempts": 1,
@@ -179,8 +179,8 @@
    },
    "none detected": {
     "attempts": 8,
-    "passed": 7,
-    "pass_rate": 87.5
+    "passed": 8,
+    "pass_rate": 100.0
    },
    "perimeterx": {
     "attempts": 31,
@@ -198,18 +198,18 @@
     "pass_rate": 100.0
    }
   },
-  "run_id": "full-20261211T0411Z",
-  "started_at": "2026-12-11T04:11:56.704Z",
-  "finished_at": "2026-12-11T04:58:48.407Z",
+  "run_id": "full-20261212T0411Z",
+  "started_at": "2026-12-12T04:11:35.014Z",
+  "finished_at": "2026-12-12T04:59:38.571Z",
   "protected": {
    "attempts": 201,
-   "passed": 195,
-   "pass_rate": 97.0
+   "passed": 196,
+   "pass_rate": 97.5
   },
   "deep": {
    "attempts": 120,
-   "passed": 110,
-   "pass_rate": 91.7
+   "passed": 113,
+   "pass_rate": 94.2
   }
  },
  "series_7d": [
@@ -247,6 +247,13 @@
    "pass_rate": 95.0,
    "attempts": 321,
    "p50_ms": 22368
+  },
+  {
+   "at": "2026-12-12T04:59:38.571Z",
+   "kind": "full",
+   "pass_rate": 96.3,
+   "attempts": 321,
+   "p50_ms": 22370
   },
   {
    "at": "2026-12-09T11:07:42.024Z",
