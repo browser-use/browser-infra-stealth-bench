@@ -106,6 +106,12 @@ def main():
             ax.text(111, y, f"{reps[0]:g} / {reps[1]:g}", va="center",
                     fontsize=11, color=muted, clip_on=False)
         ax.set_yticks(range(len(rows)), [LABELS[r["configuration"]] for r in rows], color=fg, fontsize=12)
+        for y, row in enumerate(rows):
+            # Rows re-measured after the main snapshot carry their own date under the name.
+            if row.get("measurement_date") not in (None, data["measurement_date"]):
+                ax.annotate(row["measurement_date"], xy=(0, y), xycoords=("axes fraction", "data"),
+                            xytext=(-16, -12), textcoords="offset points", ha="right", va="center",
+                            fontsize=9, color=muted, annotation_clip=False)
         ax.invert_yaxis()
         ax.set_xlim(0, 105)
         ax.set_xticks([0, 20, 40, 60, 80, 100], ["0%", "20%", "40%", "60%", "80%", "100%"])
