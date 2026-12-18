@@ -1,6 +1,6 @@
 {
  "schema": "bu-stealth-status/v1",
- "generated_at": "2026-12-18T04:12:18+00:00",
+ "generated_at": "2026-12-18T04:58:29+00:00",
  "method": {
   "provider": "browser-use",
   "proxy": "us",
@@ -110,22 +110,22 @@
  },
  "latest_full": {
   "attempts": 321,
-  "passed": 308,
-  "pass_rate": 96.0,
+  "passed": 309,
+  "pass_rate": 96.3,
   "latency_ms": {
-   "p50": 22033,
-   "p90": 45851
+   "p50": 21954,
+   "p90": 45074
   },
   "by_vendor": {
    "akamai": {
     "attempts": 69,
-    "passed": 67,
-    "pass_rate": 97.1
+    "passed": 69,
+    "pass_rate": 100.0
    },
    "amazon": {
     "attempts": 3,
-    "passed": 1,
-    "pass_rate": 33.3
+    "passed": 2,
+    "pass_rate": 66.7
    },
    "aws-waf": {
     "attempts": 1,
@@ -144,13 +144,13 @@
    },
    "custom": {
     "attempts": 48,
-    "passed": 45,
-    "pass_rate": 93.8
+    "passed": 46,
+    "pass_rate": 95.8
    },
    "datadome": {
     "attempts": 27,
-    "passed": 26,
-    "pass_rate": 96.3
+    "passed": 24,
+    "pass_rate": 88.9
    },
    "fastly": {
     "attempts": 3,
@@ -184,8 +184,8 @@
    },
    "perimeterx": {
     "attempts": 31,
-    "passed": 28,
-    "pass_rate": 90.3
+    "passed": 27,
+    "pass_rate": 87.1
    },
    "recaptcha": {
     "attempts": 8,
@@ -198,9 +198,9 @@
     "pass_rate": 100.0
    }
   },
-  "run_id": "full-20261217T0412Z",
-  "started_at": "2026-12-17T04:12:34.808Z",
-  "finished_at": "2026-12-17T04:59:22.395Z",
+  "run_id": "full-20261218T0412Z",
+  "started_at": "2026-12-18T04:12:32.819Z",
+  "finished_at": "2026-12-18T04:58:29.283Z",
   "protected": {
    "attempts": 201,
    "passed": 196,
@@ -208,8 +208,8 @@
   },
   "deep": {
    "attempts": 120,
-   "passed": 112,
-   "pass_rate": 93.3
+   "passed": 113,
+   "pass_rate": 94.2
   }
  },
  "series_7d": [
@@ -261,6 +261,13 @@
    "pass_rate": 96.0,
    "attempts": 321,
    "p50_ms": 22033
+  },
+  {
+   "at": "2026-12-18T04:58:29.283Z",
+   "kind": "full",
+   "pass_rate": 96.3,
+   "attempts": 321,
+   "p50_ms": 21954
   },
   {
    "at": "2026-12-11T05:11:30.604Z",
