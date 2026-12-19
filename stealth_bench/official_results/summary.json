@@ -460,39 +460,45 @@
     {
       "configuration": "steel",
       "attempts": 200,
-      "confirmed_access": 149,
-      "unresolved": 1,
-      "confirmed_access_percent": 74.5,
-      "possible_access_percent": 75.0,
+      "confirmed_access": 172,
+      "unresolved": 4,
+      "confirmed_access_percent": 86.0,
+      "possible_access_percent": 88.0,
       "classifications": {
-        "accessible": 149,
-        "bot_block": 50,
-        "uncertain": 1
+        "bot_block": 21,
+        "accessible": 172,
+        "login_wall": 2,
+        "network_error": 1,
+        "judge_or_capture_error": 4
       },
+      "measurement_date": "2026-12-17",
       "repetitions": [
         {
           "repetition": 1,
           "attempts": 100,
-          "confirmed_access": 74,
-          "unresolved": 1,
-          "confirmed_access_percent": 74.0,
-          "possible_access_percent": 75.0,
+          "confirmed_access": 87,
+          "unresolved": 0,
+          "confirmed_access_percent": 87.0,
+          "possible_access_percent": 87.0,
           "classifications": {
-            "accessible": 74,
-            "bot_block": 25,
-            "uncertain": 1
+            "bot_block": 11,
+            "accessible": 87,
+            "login_wall": 1,
+            "network_error": 1
           }
         },
         {
           "repetition": 2,
           "attempts": 100,
-          "confirmed_access": 75,
-          "unresolved": 0,
-          "confirmed_access_percent": 75.0,
-          "possible_access_percent": 75.0,
+          "confirmed_access": 85,
+          "unresolved": 4,
+          "confirmed_access_percent": 85.0,
+          "possible_access_percent": 89.0,
           "classifications": {
-            "accessible": 75,
-            "bot_block": 25
+            "accessible": 85,
+            "bot_block": 10,
+            "judge_or_capture_error": 4,
+            "login_wall": 1
           }
         }
       ]

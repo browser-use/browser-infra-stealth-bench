@@ -25,7 +25,7 @@ Share of 200 scheduled visits (100 sites x 2 runs) where a judge model, shown th
 | Kernel | 80.5% | 80.5% | 83% |
 | Browserbase (standard) | 78.5% | 79% | 78% |
 | Browserless | 77.5% | 86% | 83% |
-| Steel | 74.5% | 75% | 74% |
+| Steel (re-measured 2026-12-17) | 86% | 88% | 74% (2026-09-25 config) |
 | Hyperbrowser | 73.5% | 74.5% | 72% |
 
 Controls on the same sites:
