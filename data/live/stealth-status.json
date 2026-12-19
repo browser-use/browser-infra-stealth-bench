@@ -1,6 +1,6 @@
 {
  "schema": "bu-stealth-status/v1",
- "generated_at": "2026-12-19T04:11:35+00:00",
+ "generated_at": "2026-12-19T04:57:11+00:00",
  "method": {
   "provider": "browser-use",
   "proxy": "us",
@@ -110,11 +110,11 @@
  },
  "latest_full": {
   "attempts": 321,
-  "passed": 309,
-  "pass_rate": 96.3,
+  "passed": 306,
+  "pass_rate": 95.3,
   "latency_ms": {
-   "p50": 21954,
-   "p90": 45074
+   "p50": 21777,
+   "p90": 44196
   },
   "by_vendor": {
    "akamai": {
@@ -134,8 +134,8 @@
    },
    "cloudflare": {
     "attempts": 109,
-    "passed": 108,
-    "pass_rate": 99.1
+    "passed": 107,
+    "pass_rate": 98.2
    },
    "cloudfront": {
     "attempts": 1,
@@ -144,13 +144,13 @@
    },
    "custom": {
     "attempts": 48,
-    "passed": 46,
-    "pass_rate": 95.8
+    "passed": 44,
+    "pass_rate": 91.7
    },
    "datadome": {
     "attempts": 27,
-    "passed": 24,
-    "pass_rate": 88.9
+    "passed": 22,
+    "pass_rate": 81.5
    },
    "fastly": {
     "attempts": 3,
@@ -184,8 +184,8 @@
    },
    "perimeterx": {
     "attempts": 31,
-    "passed": 27,
-    "pass_rate": 87.1
+    "passed": 29,
+    "pass_rate": 93.5
    },
    "recaptcha": {
     "attempts": 8,
@@ -198,18 +198,18 @@
     "pass_rate": 100.0
    }
   },
-  "run_id": "full-20261218T0412Z",
-  "started_at": "2026-12-18T04:12:32.819Z",
-  "finished_at": "2026-12-18T04:58:29.283Z",
+  "run_id": "full-20261219T0411Z",
+  "started_at": "2026-12-19T04:11:48.092Z",
+  "finished_at": "2026-12-19T04:57:10.788Z",
   "protected": {
    "attempts": 201,
-   "passed": 196,
-   "pass_rate": 97.5
+   "passed": 194,
+   "pass_rate": 96.5
   },
   "deep": {
    "attempts": 120,
-   "passed": 113,
-   "pass_rate": 94.2
+   "passed": 112,
+   "pass_rate": 93.3
   }
  },
  "series_7d": [
@@ -261,6 +261,13 @@
    "pass_rate": 96.3,
    "attempts": 321,
    "p50_ms": 21954
+  },
+  {
+   "at": "2026-12-19T04:57:10.788Z",
+   "kind": "full",
+   "pass_rate": 95.3,
+   "attempts": 321,
+   "p50_ms": 21777
   },
   {
    "at": "2026-12-12T05:11:19.896Z",
