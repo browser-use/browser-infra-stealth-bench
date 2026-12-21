@@ -96,6 +96,49 @@ class StealthV2Tests(unittest.TestCase):
                 with self.subTest(options=options), self.assertRaisesRegex(ValueError, "^hardware is an Anchor option"):
                     asyncio.run(probe.probe(task, options, Path(".")))
 
+    def test_anchor_mac_runner_options_pass_validation_and_acquire(self):
+        import asyncio
+        import sys
+        import types
+        probe = load("v2/probe.py")
+        # The options exactly as run.py hands them to the probe.
+        options = {**load("run.py").BROWSERS["anchor-mac"], "observation_seconds": 60}
+        cdp_url = "wss://mac.example/cdp?token=private"
+        connected = []
+
+        class Reached(Exception):
+            pass
+
+        class Chromium:
+            async def connect_over_cdp(self, cdp, timeout):
+                connected.append(cdp)
+                raise Reached
+
+        class Playwright:
+            chromium = Chromium()
+
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *exc):
+                return False
+
+        fake = types.ModuleType("playwright.async_api")
+        fake.async_playwright = Playwright
+        created = {"data": {"id": "mac-session", "cdp_url": cdp_url}}
+        task = {"task_id": "t", "website": "https://example.com"}
+        with mock.patch.dict(sys.modules, {"playwright": types.ModuleType("playwright"), "playwright.async_api": fake}), \
+                mock.patch.dict("os.environ", {"ANCHORBROWSER_API_KEY": "secret-key"}), \
+                mock.patch.object(probe, "provider_request", return_value=created) as request, \
+                self.assertRaises(Reached):
+            asyncio.run(probe.probe(task, options, Path(".")))
+        self.assertEqual(connected, [cdp_url])
+        create, delete = request.call_args_list
+        self.assertEqual(create.args[0], "POST")
+        self.assertEqual(create.args[3]["session"]["hardware"], "mac")
+        # The session is released even though the connection failed.
+        self.assertEqual(delete.args[:2], ("DELETE", "https://api.anchorbrowser.io/v1/sessions/mac-session"))
+
     def test_anchor_mac_connects_with_returned_cdp_url(self):
         probe = load("v2/probe.py")
         cdp_url = "wss://mac.example/cdp?token=private"
