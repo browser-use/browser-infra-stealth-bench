@@ -8,7 +8,7 @@
   "generic_public_routes": 3,
   "effective_attempts": 2400,
   "original_attempts": 2400,
-  "one_time_missing_measurement_retries": 97,
+  "one_time_missing_measurement_retries": 101,
   "source_and_lock_hashes_verified": true,
   "original_retry_effective_lineage_verified": true,
   "public_result_fields_allowlisted": true,

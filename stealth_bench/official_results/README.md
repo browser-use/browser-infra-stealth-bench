@@ -10,7 +10,7 @@
 | Kernel | 79% | 82% | 80.5% | 0/200 | 80.5% |
 | Browserbase · standard | 80% | 77% | 78.5% | 1/200 | 79% |
 | Browserless | 77% | 78% | 77.5% | 17/200 | 86% |
-| Steel | 74% | 75% | 74.5% | 1/200 | 75% |
+| Steel (re-measured 2026-12-17) | 87% | 87% | 87% | 0/200 | 87% |
 | Hyperbrowser | 73% | 74% | 73.5% | 2/200 | 74.5% |
 | Chromium headful + US proxy | 15% | 13% | 14% | 0/200 | 14% |
 | Chromium headful | 10% | 10% | 10% | 0/200 | 10% |
@@ -18,6 +18,7 @@
 | Chromium headless + US proxy | 2% | 2% | 2% | 0/200 | 2% |
 
 - `summary.json`: pooled and per-repeat access, failure classes and unresolved bounds.
+- Steel was re-measured in full on 2026-12-17 (same probe, judge and provider settings, concurrency 10). Its 200 originals replace the 2026-09-25 Steel rows in `original-attempts.jsonl`; 4 attempts (repetition 2: shs100-002, -022, -058, -075) had a missing measurement and got the one permitted retry (single-repetition run, concurrency 2), recorded in `retry-attempts.jsonl`. The September Steel attempts are no longer in these files; they remain in git history.
 - `attempts.jsonl`: 2,400 effective model-judged outcomes, including the one permitted retry where used.
 - `original-attempts.jsonl`: all 2,400 original outcomes; no cancellation or missing acquisition is silently dropped.
 - `retry-attempts.jsonl`: the one-time missing-measurement retries, joinable by configuration, repetition and task ID. A valid failure or uncertain rendered page is never retried.

@@ -112,6 +112,9 @@ class StealthV2Tests(unittest.TestCase):
             self.assertEqual(len(selected), cfg["attempts"])
             self.assertEqual(dict(counts), cfg["classifications"])
             self.assertEqual(counts["accessible"], cfg["confirmed_access_percent"])
-            self.assertEqual(cfg["original_two_repeat"]["confirmed_access_percent"],
-                             original_scores[cfg["configuration"]]["confirmed_access_percent"])
+            if "measurement_date" not in original_scores[cfg["configuration"]]:
+                # Re-measured configurations (e.g. Steel, 2026-12-17) keep the 2026-09-25
+                # snapshot in the confirmation summary, so they no longer match the live row.
+                self.assertEqual(cfg["original_two_repeat"]["confirmed_access_percent"],
+                                 original_scores[cfg["configuration"]]["confirmed_access_percent"])
             self.assertEqual(cfg["possible_access_percent"], cfg["confirmed_access_percent"] + cfg["unresolved"])

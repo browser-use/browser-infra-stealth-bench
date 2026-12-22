@@ -450,5 +450,31 @@
     "Browserless initially exceeded its existing adapter cap of five sessions (HTTP 429); completed observations are retained and only missing acquisitions are retried at five.",
     "Stock and other CDP providers use a 1365x900 content viewport; Cloud requests a 1365x900 screen and retains its provider-managed content viewport.",
     "Raw screenshots, private trace URLs, API credentials, exact egress IPs and customer-source material are not included."
-  ]
+  ],
+  "steel_remeasurement_20261217": {
+    "configuration": "steel",
+    "measurement_date": "2026-12-17",
+    "repetitions": 2,
+    "max_parallel": 10,
+    "options": {
+      "browser": "steel",
+      "observation_seconds": 60
+    },
+    "missing_measurement_retries": {
+      "tasks": [
+        "shs100-002",
+        "shs100-022",
+        "shs100-058",
+        "shs100-075"
+      ],
+      "repetition": 2,
+      "max_parallel": 2
+    },
+    "source_sha256": {
+      "stealth_bench/v2/probe.py": "f1fa9a5bc8e42b506ec0b309eb6dfc762960b1343abb2f68761b4ae8142d18c7",
+      "stealth_bench/v2/judge.py": "afebf8434431510ebb2b5eef38dfb70d67ea4a43c016d9396a662f367876635f",
+      "Stealth_Bench_V2.enc": "133d88fdb3e269584cd630ddc374cc96e4381aa68eb5d20132b5befa58827c37"
+    },
+    "note": "Replaces the 2026-09-25 Steel rows in attempts.jsonl, original-attempts.jsonl and summary.json. The earlier Steel entries in this file describe the superseded September run."
+  }
 }

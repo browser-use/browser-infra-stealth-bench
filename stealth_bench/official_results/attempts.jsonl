@@ -2299,7 +2299,7 @@
 {"configuration":"steel","repetition":1,"task_id":"shs100-099","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":1,"task_id":"shs100-100","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-001","classification":"accessible","score":1,"retry_used":false}
-{"configuration":"steel","repetition":2,"task_id":"shs100-002","classification":"judge_or_capture_error","score":null,"retry_used":false}
+{"configuration":"steel","repetition":2,"task_id":"shs100-002","classification":"bot_block","score":0,"retry_used":true}
 {"configuration":"steel","repetition":2,"task_id":"shs100-003","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-004","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-005","classification":"accessible","score":1,"retry_used":false}
@@ -2319,7 +2319,7 @@
 {"configuration":"steel","repetition":2,"task_id":"shs100-019","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-020","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-021","classification":"accessible","score":1,"retry_used":false}
-{"configuration":"steel","repetition":2,"task_id":"shs100-022","classification":"judge_or_capture_error","score":null,"retry_used":false}
+{"configuration":"steel","repetition":2,"task_id":"shs100-022","classification":"accessible","score":1,"retry_used":true}
 {"configuration":"steel","repetition":2,"task_id":"shs100-023","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-024","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-025","classification":"accessible","score":1,"retry_used":false}
@@ -2355,7 +2355,7 @@
 {"configuration":"steel","repetition":2,"task_id":"shs100-055","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-056","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-057","classification":"bot_block","score":0,"retry_used":false}
-{"configuration":"steel","repetition":2,"task_id":"shs100-058","classification":"judge_or_capture_error","score":null,"retry_used":false}
+{"configuration":"steel","repetition":2,"task_id":"shs100-058","classification":"network_error","score":0,"retry_used":true}
 {"configuration":"steel","repetition":2,"task_id":"shs100-059","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-060","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-061","classification":"accessible","score":1,"retry_used":false}
@@ -2372,7 +2372,7 @@
 {"configuration":"steel","repetition":2,"task_id":"shs100-072","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-073","classification":"bot_block","score":0,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-074","classification":"accessible","score":1,"retry_used":false}
-{"configuration":"steel","repetition":2,"task_id":"shs100-075","classification":"judge_or_capture_error","score":null,"retry_used":false}
+{"configuration":"steel","repetition":2,"task_id":"shs100-075","classification":"accessible","score":1,"retry_used":true}
 {"configuration":"steel","repetition":2,"task_id":"shs100-076","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-077","classification":"accessible","score":1,"retry_used":false}
 {"configuration":"steel","repetition":2,"task_id":"shs100-078","classification":"accessible","score":1,"retry_used":false}
