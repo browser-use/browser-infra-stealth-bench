@@ -7,7 +7,7 @@
   "dataset_sha256": "6dee4f2eb9954c96445222b0fb8b7228689300f84001de4ba4ee9a952b0f3228",
   "selection": "Historical Cloud advantage over headful Chromium with a US proxy; all 100 frozen domains retained.",
   "metric": "Confirmed access / 200 scheduled attempts per configuration; unresolved attempts have no score.",
-  "one_time_retries": 101,
+  "one_time_retries": 97,
   "configurations": [
     {
       "configuration": "headless_direct",
@@ -460,30 +460,30 @@
     {
       "configuration": "steel",
       "attempts": 200,
-      "confirmed_access": 174,
+      "confirmed_access": 178,
       "unresolved": 0,
-      "confirmed_access_percent": 87.0,
-      "possible_access_percent": 87.0,
+      "confirmed_access_percent": 89.0,
+      "possible_access_percent": 89.0,
       "classifications": {
-        "bot_block": 22,
-        "accessible": 174,
+        "accessible": 178,
+        "bot_block": 11,
         "login_wall": 2,
-        "network_error": 2
+        "network_error": 9
       },
-      "measurement_date": "2026-12-17",
+      "measurement_date": "2026-12-22",
       "repetitions": [
         {
           "repetition": 1,
           "attempts": 100,
-          "confirmed_access": 87,
+          "confirmed_access": 91,
           "unresolved": 0,
-          "confirmed_access_percent": 87.0,
-          "possible_access_percent": 87.0,
+          "confirmed_access_percent": 91.0,
+          "possible_access_percent": 91.0,
           "classifications": {
-            "bot_block": 11,
-            "accessible": 87,
+            "accessible": 91,
+            "bot_block": 4,
             "login_wall": 1,
-            "network_error": 1
+            "network_error": 4
           }
         },
         {
@@ -495,9 +495,9 @@
           "possible_access_percent": 87.0,
           "classifications": {
             "accessible": 87,
-            "bot_block": 11,
-            "login_wall": 1,
-            "network_error": 1
+            "network_error": 5,
+            "bot_block": 7,
+            "login_wall": 1
           }
         }
       ]

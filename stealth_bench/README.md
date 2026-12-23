@@ -112,7 +112,7 @@ The public result files contain the effective outcomes, original outcomes and re
 
 ## Independent provider confirmation
 
-After the original comparison, the same 100 tasks were run once more for each of the seven managed providers: 700 original attempts plus nine one-time missing-measurement retries. Task membership, the 60-second observation and the access-v3 judge were unchanged. All providers used concurrency five, with task-order seed 20260930; some original runs used higher concurrency as documented above. Browserbase uses standard mode. The original two-repeat result files and charts are unchanged except for Steel, which was re-measured in full on 2026-12-17 (see below).
+After the original comparison, the same 100 tasks were run once more for each of the seven managed providers: 700 original attempts plus nine one-time missing-measurement retries. Task membership, the 60-second observation and the access-v3 judge were unchanged. All providers used concurrency five, with task-order seed 20260930; some original runs used higher concurrency as documented above. Browserbase uses standard mode. The original two-repeat result files and charts are unchanged except for Steel, which was re-measured in full on 2026-12-22 (see below).
 
 | Provider | Original two-run average | Fresh confirmation | Unresolved /100 |
 | --- | ---: | ---: | ---: |
@@ -121,7 +121,7 @@ After the original comparison, the same 100 tasks were run once more for each of
 | Kernel | 80.5% | 83% | 0 |
 | Anchor | 82% | 85% | 0 |
 | Hyperbrowser | 73.5% | 72% | 1 |
-| Steel | 87% (re-measured 2026-12-17) | 74% (2026-09-25 run) | 0 |
+| Steel | 89% (re-measured 2026-12-22) | 74% (2026-09-25 run) | 0 |
 | Browserless | 77.5% | 83% | 3 |
 
 <picture>
@@ -138,6 +138,6 @@ A fixed sample of three task IDs per provider produced 21 reviewed screenshots. 
 
     uv run --script stealth_bench/generate_confirmation_plot.py
 
-## Steel re-measurement (2026-12-17)
+## Steel re-measurement (2026-12-22)
 
-Steel was re-run in full on 2026-12-17: the same 100 tasks, two repetitions, the same probe, judge and Steel settings (managed proxy, native CAPTCHA solver), at concurrency 10. Four repetition-2 attempts (shs100-002, -022, -058, -075) ended as missing measurements (`judge_or_capture_error`) and received the single permitted retry at concurrency 2, matching the earlier missing-measurement retries. The retry results are the effective outcomes (2 accessible, 1 bot block, 1 network error); originals and retries are both published. Result: 174/200 confirmed access (87%), 0 unresolved, 22 bot blocks, 2 login walls and 2 network errors. The other configurations and the September confirmation run are unchanged, so Steel is not date-comparable with them. The Steel row in the charts shows its measurement date.
+Steel was re-run in full on 2026-12-22: the same 100 tasks, two repetitions, the same probe, judge and Steel settings (managed proxy, native CAPTCHA solver), at concurrency 10. No attempt had a missing measurement, so no retries were needed. Result: 178/200 confirmed access (89%), 0 unresolved, 11 bot blocks, 2 login walls and 9 network errors. Eight of the nine network errors come from four sites that failed the same way in both repetitions (three with a proxy-tunnel failure, `ERR_TUNNEL_CONNECTION_FAILED`, and one with `ERR_INVALID_AUTH_CREDENTIALS`); the ninth is a certificate error in repetition 2. They are provider-side failures and were not retried. This run replaces an earlier full Steel run on 2026-12-17 (87%, 174/200, with four missing-measurement retries); we kept the latest run and did not select between them by score. The other configurations and the September confirmation run are unchanged, so Steel is not date-comparable with them. The Steel row in the charts shows its measurement date.

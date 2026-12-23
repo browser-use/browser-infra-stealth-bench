@@ -95,7 +95,3 @@
 {"configuration":"hyperbrowser","repetition":2,"task_id":"shs100-011","classification":"accessible","score":1}
 {"configuration":"hyperbrowser","repetition":2,"task_id":"shs100-038","classification":"judge_or_capture_error","score":null}
 {"configuration":"hyperbrowser","repetition":2,"task_id":"shs100-047","classification":"accessible","score":1}
-{"configuration":"steel","repetition":2,"task_id":"shs100-002","classification":"bot_block","score":0}
-{"configuration":"steel","repetition":2,"task_id":"shs100-022","classification":"accessible","score":1}
-{"configuration":"steel","repetition":2,"task_id":"shs100-058","classification":"network_error","score":0}
-{"configuration":"steel","repetition":2,"task_id":"shs100-075","classification":"accessible","score":1}
