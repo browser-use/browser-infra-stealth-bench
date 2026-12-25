@@ -1,6 +1,6 @@
 {
  "schema": "bu-stealth-status/v1",
- "generated_at": "2026-12-25T14:11:45+00:00",
+ "generated_at": "2026-12-25T15:12:14+00:00",
  "method": {
   "provider": "browser-use",
   "proxy": "us",
@@ -20,12 +20,12 @@
   }
  },
  "latest_pulse": {
-  "attempts": 45,
-  "passed": 45,
-  "pass_rate": 100.0,
+  "attempts": 43,
+  "passed": 42,
+  "pass_rate": 97.7,
   "latency_ms": {
-   "p50": 21811,
-   "p90": 47249
+   "p50": 21940,
+   "p90": 44708
   },
   "by_vendor": {
    "akamai": {
@@ -39,8 +39,8 @@
     "pass_rate": 100.0
    },
    "cloudflare": {
-    "attempts": 16,
-    "passed": 16,
+    "attempts": 15,
+    "passed": 15,
     "pass_rate": 100.0
    },
    "cloudfront": {
@@ -55,8 +55,8 @@
    },
    "datadome": {
     "attempts": 4,
-    "passed": 4,
-    "pass_rate": 100.0
+    "passed": 3,
+    "pass_rate": 75.0
    },
    "fastly": {
     "attempts": 1,
@@ -83,11 +83,6 @@
     "passed": 1,
     "pass_rate": 100.0
    },
-   "none detected": {
-    "attempts": 1,
-    "passed": 1,
-    "pass_rate": 100.0
-   },
    "perimeterx": {
     "attempts": 4,
     "passed": 4,
@@ -104,9 +99,9 @@
     "pass_rate": 100.0
    }
   },
-  "run_id": "pulse-20261225T1405Z",
-  "started_at": "2026-12-25T14:05:23.214Z",
-  "finished_at": "2026-12-25T14:11:45.103Z"
+  "run_id": "pulse-20261225T1505Z",
+  "started_at": "2026-12-25T15:05:26.676Z",
+  "finished_at": "2026-12-25T15:12:13.683Z"
  },
  "latest_full": {
   "attempts": 321,
@@ -261,20 +256,6 @@
    "pass_rate": 96.3,
    "attempts": 321,
    "p50_ms": 21801
-  },
-  {
-   "at": "2026-12-18T14:11:47.249Z",
-   "kind": "pulse",
-   "pass_rate": 100.0,
-   "attempts": 45,
-   "p50_ms": 22148
-  },
-  {
-   "at": "2026-12-18T15:11:39.022Z",
-   "kind": "pulse",
-   "pass_rate": 97.8,
-   "attempts": 45,
-   "p50_ms": 22585
   },
   {
    "at": "2026-12-18T16:11:43.469Z",
@@ -1444,6 +1425,13 @@
    "pass_rate": 100.0,
    "attempts": 45,
    "p50_ms": 21811
+  },
+  {
+   "at": "2026-12-25T15:12:13.683Z",
+   "kind": "pulse",
+   "pass_rate": 97.7,
+   "attempts": 43,
+   "p50_ms": 21940
   }
  ]
 }
