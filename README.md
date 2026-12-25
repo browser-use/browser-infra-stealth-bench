@@ -16,16 +16,16 @@ If you want a neutral number, bring your own site list and run the same harness 
 
 ## Results
 
-Share of 200 scheduled visits (100 sites x 2 runs) where a judge model, shown the page without the provider name, confirmed the real site loaded within 60 seconds. Measured 2026-09-25.
+Share of 200 scheduled visits (100 sites x 2 runs) where a judge model, shown the page without the provider name, confirmed the real site loaded within 60 seconds. Measured 2026-09-25, except Steel, which was re-measured on 2026-12-22 (see below).
 
 | Provider | Access | Possible access (incl. unresolved) | Fresh confirmation run (100 visits) |
 | --- | ---: | ---: | ---: |
 | Browser Use Cloud | 90.5% | 90.5% | 90% |
+| Steel (re-measured 2026-12-22) | 89% | 89% | 74% (2026-09-25 run) |
 | Anchor | 82% | 82% | 85% |
 | Kernel | 80.5% | 80.5% | 83% |
 | Browserbase (standard) | 78.5% | 79% | 78% |
 | Browserless | 77.5% | 86% | 83% |
-| Steel | 74.5% | 75% | 74% |
 | Hyperbrowser | 73.5% | 74.5% | 72% |
 
 Controls on the same sites:
@@ -40,7 +40,7 @@ Controls on the same sites:
 
 "Possible access" adds visits the judge could not resolve (blank or contradictory evidence). Browserless had 17 of those, so its range is 77.5% to 86%. Unresolved visits are never counted as blocks and never dropped.
 
-The confirmation column is a second, independent run of the 7 providers (same 100 sites, same judge, one visit each, concurrency 5 for everyone). Kernel, Anchor and Browserless scored higher in it than in the original run. Ranks 2 to 7 are close and move between runs; treat gaps of a few points as noise.
+The confirmation column is a second, independent run of the 7 providers (same 100 sites, same judge, one visit each, concurrency 5 for everyone). Kernel, Anchor and Browserless scored higher in it than in the original run. Steel's row is a separate full re-run on 2026-12-22 with the same probe, judge and provider settings; its confirmation column is still the September run, so it is not date-comparable with the other rows. Ranks 2 to 7 are close and move between runs; treat gaps of a few points as noise.
 
 ## Method
 
@@ -113,7 +113,7 @@ Your numbers will differ from ours: sites, proxies and solvers change. If you ge
 | --- | --- |
 | `stealth_bench/official_results/attempts.jsonl` | 2,400 effective outcomes (12 configs x 100 sites x 2 runs) |
 | `stealth_bench/official_results/original-attempts.jsonl` | the same before the one allowed retry |
-| `stealth_bench/official_results/retry-attempts.jsonl` | 97 missing-measurement retries |
+| `stealth_bench/official_results/retry-attempts.jsonl` | 97 missing-measurement retries (2026-09-25; none for the Steel re-measurement) |
 | `stealth_bench/official_results/summary.json` | per-config rates, failure classes, unresolved bounds |
 | `stealth_bench/official_results/provenance.json` | pinned dataset hash, code hashes, requested provider settings |
 | `stealth_bench/official_results/judge-sensitivity.json` | bounds with audited ambiguous cases treated as unresolved |
