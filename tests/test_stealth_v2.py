@@ -3,6 +3,7 @@ import importlib.util
 import json
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -51,6 +52,110 @@ class StealthV2Tests(unittest.TestCase):
         self.assertEqual(blind, {"requested_url": "https://example.com", "snapshots": [
             {"text": "Verify you are human", "screenshot": "access-1.png"}]})
         self.assertIn("provider_configuration", evidence)
+
+    def test_anchor_mac_configuration_uses_anchor_key(self):
+        run = load("run.py")
+        self.assertEqual(run.BROWSERS["anchor-mac"], {"browser": "anchor", "hardware": "mac"})
+        self.assertEqual(run.PROVIDER_KEYS[run.BROWSERS["anchor-mac"]["browser"]], ["ANCHORBROWSER_API_KEY"])
+
+    def test_anchor_mac_request_body(self):
+        with mock.patch.dict("os.environ", {"ANCHORBROWSER_API_KEY": "secret-key"}):
+            url, headers, payload = load("v2/probe.py").provider_spec("anchor", {"browser": "anchor", "hardware": "mac"})
+        self.assertEqual(url, "https://api.anchorbrowser.io/v1/sessions")
+        self.assertEqual(headers, {"anchor-api-key": "secret-key"})
+        self.assertEqual(payload, {
+            "session": {"hardware": "mac", "proxy": {"active": True, "country_code": "us"}},
+            "browser": {"captcha_solver": {"active": True}},
+        })
+
+    def test_anchor_request_body_is_unchanged(self):
+        with mock.patch.dict("os.environ", {"ANCHORBROWSER_API_KEY": "secret-key"}):
+            _, _, payload = load("v2/probe.py").provider_spec("anchor", {"browser": "anchor"})
+        self.assertEqual(payload, {
+            "session": {"proxy": {"type": "anchor_residential", "active": True}},
+            "browser": {
+                "captcha_solver": {"active": True}, "extra_stealth": {"active": True},
+                "adblock": {"active": True}, "popup_blocker": {"active": True},
+                "force_popups_as_tabs": {"active": True},
+            },
+        })
+
+    def test_hardware_option_is_anchor_mac_only(self):
+        import asyncio
+        import sys
+        import types
+        probe = load("v2/probe.py")
+        fake = types.ModuleType("playwright.async_api")
+        fake.async_playwright = None
+        task = {"task_id": "t", "website": "https://example.com"}
+        with mock.patch.dict(sys.modules, {"playwright": types.ModuleType("playwright"), "playwright.async_api": fake}):
+            for options in ({"browser": "anchor", "hardware": "windows"},
+                            {"browser": "anchor", "hardware": True},
+                            {"browser": "kernel", "hardware": "mac"},
+                            {"browser": "local", "hardware": "mac"}):
+                with self.subTest(options=options), self.assertRaisesRegex(ValueError, "^hardware is an Anchor option"):
+                    asyncio.run(probe.probe(task, options, Path(".")))
+
+    def test_anchor_mac_runner_options_pass_validation_and_acquire(self):
+        import asyncio
+        import sys
+        import types
+        probe = load("v2/probe.py")
+        # The options exactly as run.py hands them to the probe.
+        options = {**load("run.py").BROWSERS["anchor-mac"], "observation_seconds": 60}
+        cdp_url = "wss://mac.example/cdp?token=private"
+        connected = []
+
+        class Reached(Exception):
+            pass
+
+        class Chromium:
+            async def connect_over_cdp(self, cdp, timeout):
+                connected.append(cdp)
+                raise Reached
+
+        class Playwright:
+            chromium = Chromium()
+
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *exc):
+                return False
+
+        fake = types.ModuleType("playwright.async_api")
+        fake.async_playwright = Playwright
+        created = {"data": {"id": "mac-session", "cdp_url": cdp_url}}
+        task = {"task_id": "t", "website": "https://example.com"}
+        with mock.patch.dict(sys.modules, {"playwright": types.ModuleType("playwright"), "playwright.async_api": fake}), \
+                mock.patch.dict("os.environ", {"ANCHORBROWSER_API_KEY": "secret-key"}), \
+                mock.patch.object(probe, "provider_request", return_value=created) as request, \
+                self.assertRaises(Reached):
+            asyncio.run(probe.probe(task, options, Path(".")))
+        self.assertEqual(connected, [cdp_url])
+        create, delete = request.call_args_list
+        self.assertEqual(create.args[0], "POST")
+        self.assertEqual(create.args[3]["session"]["hardware"], "mac")
+        # The session is released even though the connection failed.
+        self.assertEqual(delete.args[:2], ("DELETE", "https://api.anchorbrowser.io/v1/sessions/mac-session"))
+
+    def test_anchor_mac_connects_with_returned_cdp_url(self):
+        probe = load("v2/probe.py")
+        cdp_url = "wss://mac.example/cdp?token=private"
+        created = {"data": {"id": "mac-session", "cdp_url": cdp_url}}
+        with mock.patch.dict("os.environ", {"ANCHORBROWSER_API_KEY": "secret-key"}), \
+                mock.patch.object(probe, "provider_request", return_value=created) as request:
+            cdp, retained, cleanup = probe.acquire_provider("anchor", {"browser": "anchor", "hardware": "mac"})
+            plain_cdp, _, _ = probe.acquire_provider("anchor", {"browser": "anchor"})
+        self.assertEqual(cdp, cdp_url)
+        self.assertEqual(plain_cdp, "wss://connect.anchorbrowser.io?apiKey=secret-key&sessionId=mac-session")
+        self.assertEqual(request.call_args_list[0].args[0], "POST")
+        self.assertEqual(cleanup, ("DELETE", "https://api.anchorbrowser.io/v1/sessions/mac-session",
+                                   {"anchor-api-key": "secret-key"}))
+        text = json.dumps(retained)
+        self.assertNotIn("secret-key", text)
+        self.assertNotIn(cdp_url, text)
+        self.assertNotIn("private", text)
 
     def test_network_failure_is_not_labeled_captcha(self):
         result = load("v2/judge.py").judgment(
