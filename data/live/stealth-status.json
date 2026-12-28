@@ -1,6 +1,6 @@
 {
  "schema": "bu-stealth-status/v1",
- "generated_at": "2026-12-28T04:11:58+00:00",
+ "generated_at": "2026-12-28T04:58:53+00:00",
  "method": {
   "provider": "browser-use",
   "proxy": "us",
@@ -110,11 +110,11 @@
  },
  "latest_full": {
   "attempts": 321,
-  "passed": 305,
-  "pass_rate": 95.0,
+  "passed": 308,
+  "pass_rate": 96.0,
   "latency_ms": {
-   "p50": 21872,
-   "p90": 45160
+   "p50": 21801,
+   "p90": 45157
   },
   "by_vendor": {
    "akamai": {
@@ -134,8 +134,8 @@
    },
    "cloudflare": {
     "attempts": 109,
-    "passed": 107,
-    "pass_rate": 98.2
+    "passed": 108,
+    "pass_rate": 99.1
    },
    "cloudfront": {
     "attempts": 1,
@@ -149,8 +149,8 @@
    },
    "datadome": {
     "attempts": 27,
-    "passed": 24,
-    "pass_rate": 88.9
+    "passed": 25,
+    "pass_rate": 92.6
    },
    "fastly": {
     "attempts": 3,
@@ -184,8 +184,8 @@
    },
    "perimeterx": {
     "attempts": 31,
-    "passed": 28,
-    "pass_rate": 90.3
+    "passed": 29,
+    "pass_rate": 93.5
    },
    "recaptcha": {
     "attempts": 8,
@@ -198,13 +198,13 @@
     "pass_rate": 100.0
    }
   },
-  "run_id": "full-20261227T0411Z",
-  "started_at": "2026-12-27T04:11:52.019Z",
-  "finished_at": "2026-12-27T04:58:05.080Z",
+  "run_id": "full-20261228T0412Z",
+  "started_at": "2026-12-28T04:12:11.456Z",
+  "finished_at": "2026-12-28T04:58:52.975Z",
   "protected": {
    "attempts": 201,
-   "passed": 192,
-   "pass_rate": 95.5
+   "passed": 195,
+   "pass_rate": 97.0
   },
   "deep": {
    "attempts": 120,
@@ -213,13 +213,6 @@
   }
  },
  "series_7d": [
-  {
-   "at": "2026-12-21T04:58:12.151Z",
-   "kind": "full",
-   "pass_rate": 94.7,
-   "attempts": 321,
-   "p50_ms": 21658
-  },
   {
    "at": "2026-12-22T04:59:15.872Z",
    "kind": "full",
@@ -263,11 +256,11 @@
    "p50_ms": 21872
   },
   {
-   "at": "2026-12-21T04:12:03.885Z",
-   "kind": "pulse",
-   "pass_rate": 100.0,
-   "attempts": 45,
-   "p50_ms": 22177
+   "at": "2026-12-28T04:58:52.975Z",
+   "kind": "full",
+   "pass_rate": 96.0,
+   "attempts": 321,
+   "p50_ms": 21801
   },
   {
    "at": "2026-12-21T05:12:10.389Z",
