@@ -103,7 +103,7 @@ uv run --locked --script stealth_bench/run.py --browser headful-proxy --task-ids
 uv run --locked --script stealth_bench/run.py --browser browserbase --repetitions 2
 ```
 
-`--browser` takes `headless`, `headful`, `headless-proxy`, `headful-proxy`, `browser-use`, `browser-use-no-solver`, `browserbase`, `browserbase-verified`, `kernel`, `anchor`, `hyperbrowser`, `steel`, `browserless`. Each run writes to `run_data/stealth_v2/` (git-ignored; it contains decrypted sites and raw page content, keep it private).
+`--browser` takes `headless`, `headful`, `headless-proxy`, `headful-proxy`, `browser-use`, `browser-use-no-solver`, `browserbase`, `browserbase-verified`, `kernel`, `anchor`, `anchor-mac`, `hyperbrowser`, `steel`, `browserless`. Each run writes to `run_data/stealth_v2/` (git-ignored; it contains decrypted sites and raw page content, keep it private).
 
 Your numbers will differ from ours: sites, proxies and solvers change. If you get something very different, open an issue with your `run_data` summary.
 
