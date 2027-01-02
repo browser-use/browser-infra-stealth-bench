@@ -1,6 +1,6 @@
 {
  "schema": "bu-stealth-status/v1",
- "generated_at": "2027-01-02T04:11:35+00:00",
+ "generated_at": "2027-01-02T04:57:07+00:00",
  "method": {
   "provider": "browser-use",
   "proxy": "us",
@@ -113,8 +113,8 @@
   "passed": 308,
   "pass_rate": 96.0,
   "latency_ms": {
-   "p50": 21747,
-   "p90": 44383
+   "p50": 21763,
+   "p90": 44595
   },
   "by_vendor": {
    "akamai": {
@@ -124,8 +124,8 @@
    },
    "amazon": {
     "attempts": 3,
-    "passed": 1,
-    "pass_rate": 33.3
+    "passed": 2,
+    "pass_rate": 66.7
    },
    "aws-waf": {
     "attempts": 1,
@@ -159,8 +159,8 @@
    },
    "geetest": {
     "attempts": 4,
-    "passed": 2,
-    "pass_rate": 50.0
+    "passed": 3,
+    "pass_rate": 75.0
    },
    "hcaptcha": {
     "attempts": 3,
@@ -184,8 +184,8 @@
    },
    "perimeterx": {
     "attempts": 31,
-    "passed": 28,
-    "pass_rate": 90.3
+    "passed": 26,
+    "pass_rate": 83.9
    },
    "recaptcha": {
     "attempts": 8,
@@ -198,9 +198,9 @@
     "pass_rate": 100.0
    }
   },
-  "run_id": "full-20270101T0411Z",
-  "started_at": "2027-01-01T04:11:30.277Z",
-  "finished_at": "2027-01-01T04:56:30.472Z",
+  "run_id": "full-20270102T0411Z",
+  "started_at": "2027-01-02T04:11:51.068Z",
+  "finished_at": "2027-01-02T04:57:07.064Z",
   "protected": {
    "attempts": 201,
    "passed": 194,
@@ -213,13 +213,6 @@
   }
  },
  "series_7d": [
-  {
-   "at": "2026-12-26T04:56:45.994Z",
-   "kind": "full",
-   "pass_rate": 95.6,
-   "attempts": 321,
-   "p50_ms": 21681
-  },
   {
    "at": "2026-12-27T04:58:05.080Z",
    "kind": "full",
@@ -263,11 +256,11 @@
    "p50_ms": 21747
   },
   {
-   "at": "2026-12-26T04:11:44.824Z",
-   "kind": "pulse",
-   "pass_rate": 97.8,
-   "attempts": 45,
-   "p50_ms": 21975
+   "at": "2027-01-02T04:57:07.064Z",
+   "kind": "full",
+   "pass_rate": 96.0,
+   "attempts": 321,
+   "p50_ms": 21763
   },
   {
    "at": "2026-12-26T05:11:32.375Z",
